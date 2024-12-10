@@ -14,6 +14,9 @@ Implementation:
 Book Class: Stores book details (ISBN, title, author, year).
 HashMap Class: Adds, searches, removes books.
 Merge Sort Function: Sorts books by attributes like title or year.
+
+Testing: to test all features
+
 **ISSUES:**
 
 Fixed an issue in remove_book that accidentally cleared entire buckets instead of removing a single book.
