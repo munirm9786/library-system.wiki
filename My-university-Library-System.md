@@ -43,5 +43,5 @@ Remove books and confirm results.
 Sort books by title, author, or year.
 **Results:**
 
-All features work as expected.
-Handles large datasets effectively.
+All features are working as expected.
+this systems handles large datasets effectively.
